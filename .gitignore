@@ -1,0 +1,9 @@
+__pycache__/
+build_docs.py
+*.py[cod]
+.DS_Store
+_ensemble.npy
+agent_workdir/
+steps/_step.py
+steps/trace.json
+steps/trace_*.json
